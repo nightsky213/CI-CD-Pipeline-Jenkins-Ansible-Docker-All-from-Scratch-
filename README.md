@@ -34,5 +34,4 @@ cd ansible
 ansible-playbook -i inventory playbook.yml
 ```
 
-## Author
-Vibhava Ni
+
