@@ -1,0 +1,9 @@
+
+- hosts: all
+  become: true
+  tasks:
+    - name: Stop existing container
+      shell: docker stop myapp || true && docker rm myapp || true
+
+    - name: Run Docker container
+      shell: docker run -d --name myapp -p 80:5000 myapp:latest
